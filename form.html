@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <div>
+        <form action="login.py" method="post" autocomplete="off">
+            <div>
+                  <label for="email">Email</label>
+                  <input type="email" id="email" name="email"> 
+            </div>
+
+            <div>
+                 <label for="pwd">password</label>
+                 <input type="password" id="pwd" password="password">
+            </div>
+
+            <div>
+                 <input type="submit" value="login">                                                   
+            </div>
+
+        </form>
+        <p>Choose your Gender</p>
+        <form action="" >
+            <div>
+                <input type="radio" id="male" name="Gender" value="Male">
+                <label for="male">Male</label>
+            </div>
+            <div>
+                <input type="radio" id="female" name="Gender" value="Female">
+                <label for="female">Female</label>
+            </div>
+
+               </form>
+        <p>Your fav food</p>
+        <form action="" >
+            <div>
+                <input type="checkbox" id="food1" name="food1" value="Momo">
+                <label for="food1">Momo</label>
+            </div>
+            <div>
+                <input type="checkbox" id="food2" name="food2" value="chicken rice">
+                <label for="food2">chicken rice</label>
+            </div>
+        </form>
+        
+        <form action="">
+            <input type="image" src="image/6.jpg" alt="Submit" width="48" height="48">
+        </form>
+
+        <form action="">
+            <label for="course">Choose your course:</label>
+            <select id="course" name="course">
+                <option value="csn">CSN</option>
+                <option value="multimedia">MultiMedia</option>
+                <option value="civil">Civil</option>
+
+            </select>
+        </form>
+
+        <form action="">
+            <textarea name="message" rows="10" cols="50">
+            My name is Rigyal.
+            </textarea>
+        </form>
+        </form>
+    </div>
+    
+</body>
+</html>
